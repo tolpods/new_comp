@@ -18,6 +18,11 @@ try:
     for path in ['index.html', 'explorer.html', 'privacy.html', 'terms.html', 'cookies.html', '404.html', 'investors/index.html', 'investors/admin.html']:
         pg = page(); pg.goto(B + path); pg.wait_for_timeout(1800 if path in ('index.html', 'explorer.html') else 500)
         t(not pg.errs, f'{path}: no console errors' + (f' ({pg.errs[:1]})' if pg.errs else '')); pg.context.close()
+    print('Styling is applied (a missing stylesheet makes pages fall back to plain text)')
+    for path in ['index.html', 'privacy.html', 'terms.html', 'cookies.html', '404.html']:
+        pg = page(); pg.goto(B + path); pg.wait_for_timeout(300)
+        bg = pg.evaluate("getComputedStyle(document.body).backgroundColor"); ff = pg.evaluate("getComputedStyle(document.body).fontFamily")
+        t(bg == 'rgb(35, 43, 31)' and 'DM Sans' in ff, f'{path}: dark brand background and DM Sans font applied'); pg.context.close()
     print('Home page')
     for w in (375, 768, 1360):
         pg = page(w, 800); pg.goto(B); pg.wait_for_timeout(800)
