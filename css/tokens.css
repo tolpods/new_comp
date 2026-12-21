@@ -1,0 +1,52 @@
+/* Tolpods design tokens: the only place colour, type, spacing, radius and motion values are defined.
+   Palette is the existing brand palette; neutrals on the dark ground are tinted toward its green hue. */
+:root {
+  /* colour */
+  --c-ground: #232b1f;                      /* page */
+  --c-raise: #2b3527;                       /* a surface slightly above the page */
+  --c-sunk: #1c241a;                        /* a surface slightly below the page */
+  --c-text: #f6f2e9;                        /* cream */
+  --c-text-2: #c9d0bd;                      /* secondary text, 9:1 on ground */
+  --c-text-3: #a3ad96;                      /* tertiary / captions, 6:1 on ground */
+  --c-line: rgba(246, 242, 233, .12);       /* 1px hairlines */
+  --c-line-strong: rgba(246, 242, 233, .28);
+  --c-accent: #d8b98a;                      /* the one accent: primary actions and one highlighted word */
+  --c-accent-hover: #e6cba0;
+  --c-accent-ink: #232b1f;                  /* text on the accent */
+  --c-paper: #f6f2e9;                       /* light card */
+  --c-paper-ink: #232b1f;
+  --c-paper-ink-2: #525a49;
+  --c-paper-line: rgba(35, 43, 31, .28);
+  --c-stage: #dde4d2;                       /* the pod render's own background */
+  --c-error-on-dark: #f1a894;
+  --c-error-on-paper: #8f3b2c;
+  --c-ok-on-paper: #475d40;
+
+  /* type */
+  --f-head: "Plus Jakarta Sans", "DM Sans", system-ui, sans-serif;
+  --f-body: "DM Sans", system-ui, sans-serif;
+  --t-sm: .875rem;                          /* 14 */
+  --t-base: 1.0625rem;                      /* 17 */
+  --t-md: 1.375rem;                         /* 22 */
+  --t-lg: clamp(1.625rem, 2.2vw, 2rem);     /* 26-32 */
+  --t-xl: clamp(2rem, 3.6vw, 3rem);         /* 32-48 */
+  --t-2xl: clamp(2.75rem, 5.4vw, 4rem);     /* 44-64 */
+  --lh-body: 1.6; --lh-head: 1.08;
+
+  /* spacing: 4 8 12 16 24 32 48 64 96 128 */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px; --s-10: 128px;
+  --section: clamp(72px, 9vw, 128px);
+
+  /* layout */
+  --wrap: 1200px;
+  --gutter: clamp(24px, 5vw, 64px);
+  --edge: max(var(--gutter), calc((100% - var(--wrap)) / 2));   /* the one left/right edge every section shares */
+  --col-gap: 24px;
+
+  /* shape */
+  --r-1: 2px; --r-2: 4px;
+
+  /* motion */
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --d-in: 320ms; --d-fast: 160ms;
+}

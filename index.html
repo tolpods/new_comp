@@ -26,6 +26,7 @@
   <meta name="twitter:image" content="https://tolpods.com/assets/og.jpg">
   <link rel="preload" href="fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/departure.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"TolPods Inc.","description":"Private rest pods in airports.","address":{"@type":"PostalAddress","addressLocality":"Las Vegas","addressRegion":"NV"}}</script>
   <script type="importmap">
@@ -47,14 +48,14 @@
   <main id="main">
     <section class="hero" aria-labelledby="h1">
       <div class="copy">
-        <span class="lab">Tolpods</span>
         <h1 id="h1">Your private airport <em>escape</em></h1>
         <p class="lead">Luxury private pods in US airports.</p>
         <p class="lead sec">Relax, recharge, and reclaim your layover.</p>
         <div class="actions">
-          <a class="btn primary" href="explorer.html">View the pod &rarr;</a>
-          <a class="btn" href="#features">View features</a>
+          <a class="btn primary" href="#waitlist">Join waitlist</a>
+          <a class="btn link" href="explorer.html">View the pod &rarr;</a>
         </div>
+        <p class="hero-board" aria-hidden="true"><span class="flap"><i style="--i:0">P</i><i style="--i:1">H</i><i style="--i:2">X</i></span><span>&rarr;</span><span class="flap"><i style="--i:3">L</i><i style="--i:4">A</i><i style="--i:5">S</i></span></p>
       </div>
       <div class="viewer" id="viewer">
         <img class="poster" src="assets/hero.jpg" alt="Tolpods rest pod" width="440" height="440">
@@ -77,12 +78,12 @@
     <section class="block" id="features">
       <h2>Everything you need, in <em>one small pod</em></h2>
       <p class="sub">Open the storage, pull out the desk and recline the chair in the 3D explorer.</p>
-      <div class="tbl"><div class="r"><span class="cd">F-01</span><h3>Massage chair</h3><p>Compact 32&Prime; chair with an upright, a 110&deg; normal and a full zero-gravity recline, plus a 12&Prime; leg extension (73&Prime; long, 83&Prime; with it out). Controller tablet on the armrest.</p></div><div class="r"><span class="cd">F-02</span><h3>Pull-out desks</h3><p>Two powered desks rise out of the armrests, rotate and join with magnets into one 25&Prime; desk.</p></div><div class="r"><span class="cd">F-03</span><h3>50&Prime; TV on a ceiling rail</h3><p>Rolls along a sturdy ceiling rail and flips up out of the way so you can walk in.</p></div><div class="r"><span class="cd">F-04</span><h3>Premium storage</h3><p>A full-height locker for a large suitcase. It locks from the app.</p></div><div class="r"><span class="cd">F-05</span><h3>Pillows &amp; blankets</h3><p>Fifteen packets in three divisions, dispensed one at a time from the app.</p></div><div class="r"><span class="cd">F-06</span><h3>Smart minibar</h3><p>Weight-sensor shelf with 30&ndash;40 items and a cleaning-supply cabinet below.</p></div><div class="r"><span class="cd">F-07</span><h3>Smart trash</h3><p>Four rotating cans with compactors, a no-touch opening and a foot-lever backup.</p></div><div class="r"><span class="cd">F-08</span><h3>Two layers of smart glass</h3><p>Optional PDLC glass: one layer to chair level, one to the top, plus a fixed pane beside the door.</p></div><div class="r"><span class="cd">F-09</span><h3>Public side</h3><p>Cold-drink and snack vending, refrigerated storage, a touch screen and an ad screen, plus a snack machine and a lockable refrigerated machine on the side walls.</p></div><div class="r"><span class="cd">F-10</span><h3>Tinted moonroof</h3><p>A flat tinted-glass roof that works like a car moonroof: a cream shade slides back, the glass tilts up at the rear, then slides open. The tilted position doubles as a fire vent.</p></div><div class="r"><span class="cd">F-11</span><h3>On wheels</h3><p>Wheels under every component; solid locks replace them when parked.</p></div></div>
       <div class="band2">
         <div class="c1"><span>Recline</span><b>Zero-gravity recline</b><p>Upright, 110&deg; normal or fully reclined, with a 12&Prime; leg extension.</p></div>
         <div class="c2"><span>Overhead</span><b>Tinted moonroof</b><p>A glass roof that tilts up at the rear, then slides open.</p></div>
         <a class="c3" href="explorer.html"><span>Step inside</span><b>Try it in the 3D explorer</b><p class="go">Open the explorer &rarr;</p></a>
       </div>
+      <div class="tbl"><div class="r"><span class="cd">F-01</span><h3>Massage chair</h3><p>Compact 32&Prime; chair with an upright, a 110&deg; normal and a full zero-gravity recline, plus a 12&Prime; leg extension (73&Prime; long, 83&Prime; with it out). Controller tablet on the armrest.</p></div><div class="r"><span class="cd">F-02</span><h3>Pull-out desks</h3><p>Two powered desks rise out of the armrests, rotate and join with magnets into one 25&Prime; desk.</p></div><div class="r"><span class="cd">F-03</span><h3>50&Prime; TV on a ceiling rail</h3><p>Rolls along a sturdy ceiling rail and flips up out of the way so you can walk in.</p></div><div class="r"><span class="cd">F-04</span><h3>Premium storage</h3><p>A full-height locker for a large suitcase. It locks from the app.</p></div><div class="r"><span class="cd">F-05</span><h3>Pillows &amp; blankets</h3><p>Fifteen packets in three divisions, dispensed one at a time from the app.</p></div><div class="r"><span class="cd">F-06</span><h3>Smart minibar</h3><p>Weight-sensor shelf with 30&ndash;40 items and a cleaning-supply cabinet below.</p></div><div class="r"><span class="cd">F-07</span><h3>Smart trash</h3><p>Four rotating cans with compactors, a no-touch opening and a foot-lever backup.</p></div><div class="r"><span class="cd">F-08</span><h3>Two layers of smart glass</h3><p>Optional PDLC glass: one layer to chair level, one to the top, plus a fixed pane beside the door.</p></div><div class="r"><span class="cd">F-09</span><h3>Public side</h3><p>Cold-drink and snack vending, refrigerated storage, a touch screen and an ad screen, plus a snack machine and a lockable refrigerated machine on the side walls.</p></div><div class="r"><span class="cd">F-10</span><h3>Tinted moonroof</h3><p>A flat tinted-glass roof that works like a car moonroof: a cream shade slides back, the glass tilts up at the rear, then slides open. The tilted position doubles as a fire vent.</p></div><div class="r"><span class="cd">F-11</span><h3>On wheels</h3><p>Wheels under every component; solid locks replace them when parked.</p></div></div>
     </section>
 
     <section class="block" id="how">
@@ -117,12 +118,10 @@
             <p class="err" role="alert" hidden></p>
             <p class="thanks" role="status" hidden>Thank you &mdash; you're on the list.</p>
           </div>
-          <div class="stub" aria-hidden="true"><span>TP 101</span><div class="bar"></div><span>PHX &middot; LAS</span></div>
         </form>
         <div class="contact" id="contact">
-          <span class="lab">Link</span>
           <h2>Contact <em>us</em></h2>
-          <p class="links"><a href="#" rel="noopener">Social media</a><a href="mailto:hello@tolpods.com">hello@tolpods.com</a></p>
+          <p class="links"><a href="mailto:hello@tolpods.com">hello@tolpods.com</a></p>
           <form id="contactForm" novalidate>
             <div class="two"><label>Name<input name="name" required autocomplete="name" maxlength="120"></label>
             <label>Email<input type="email" name="email" required autocomplete="email" maxlength="254"></label></div>
