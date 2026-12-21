@@ -22,6 +22,14 @@
   --c-error-on-paper: #8f3b2c;
   --c-ok-on-paper: #475d40;
 
+  --c-hair: #3a4535;                        /* solid hairlines used by the departure-board layout */
+  --c-soft-text: #b9c3ac;                   /* secondary text on dark */
+  --c-card: #1c241a;                        /* boxed card */
+  --c-hover: #2c3727;                       /* row hover */
+  --c-faint-text: #8d977f;                  /* footer */
+  --c-board: #11150f;                       /* flip-board tile */
+  --pad: max(40px, calc((100vw - 1360px) / 2));   /* the one side margin every section shares */
+
   /* type */
   --f-head: "Plus Jakarta Sans", "DM Sans", system-ui, sans-serif;
   --f-body: "DM Sans", system-ui, sans-serif;
