@@ -89,6 +89,21 @@ body.dep { background: var(--c-ground); color: var(--c-text); font: 400 17px/1.5
 .dep .gates h3 { font: 600 1.15rem var(--f-head); }
 .dep .gates p { color: var(--c-soft-text); font-size: .98rem; margin-top: 4px; }
 
+/* who it's for */
+.dep .uses { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 44px var(--pad) 0; border-top: 1px solid var(--c-accent); padding: 0; list-style: none; }
+.dep .uses li { padding: 28px 28px 0 0; }
+.dep .uses h3 { font: 600 1.25rem/1.15 var(--f-head); letter-spacing: -.02em; }
+.dep .uses p { color: var(--c-soft-text); font-size: .98rem; line-height: 1.6; margin-top: 8px; }
+
+/* faq */
+.dep .faq { margin: 44px var(--pad) 0; border-top: 1px solid var(--c-accent); max-width: 860px; }
+.dep .faq details { border-bottom: 1px solid var(--c-hair); }
+.dep .faq summary { cursor: pointer; list-style: none; padding: 20px 40px 20px 0; position: relative; font: 600 1.15rem/1.3 var(--f-head); letter-spacing: -.01em; }
+.dep .faq summary::-webkit-details-marker { display: none; }
+.dep .faq summary::after { content: "+"; position: absolute; right: 4px; top: 16px; font: 400 1.6rem/1 var(--f-body); color: var(--c-accent); }
+.dep .faq details[open] summary::after { content: "\2212"; }
+.dep .faq details p { color: var(--c-soft-text); padding: 0 40px 22px 0; max-width: 62ch; }
+
 /* airports */
 .dep .air { margin: 44px var(--pad) 0; }
 .dep .air .r { display: grid; grid-template-columns: 240px minmax(0, 1fr) auto; gap: 36px; align-items: center; padding: 22px 0; border-top: 1px solid var(--c-hair); }
@@ -166,6 +181,7 @@ body.dep { background: var(--c-ground); color: var(--c-text); font: 400 17px/1.5
   .dep .sec { padding-top: 72px; }
   .dep .tbl .r { grid-template-columns: 60px minmax(0, 1fr); } .dep .tbl .r p { grid-column: 2; }
   .dep .band2 { grid-template-columns: 1fr; } .dep .band2 > * { min-height: 190px; }
+  .dep .uses { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .dep .gates { grid-template-columns: repeat(2, minmax(0, 1fr)); } .dep .gates li:nth-child(2) { border-right: 0; } .dep .gates li:nth-child(-n+2) { border-bottom: 1px solid var(--c-hair); }
   .dep .air .r { grid-template-columns: 1fr; gap: 12px; }
   .dep .wl2 { grid-template-columns: 1fr; padding: 72px var(--pad) 64px; }
@@ -174,6 +190,7 @@ body.dep { background: var(--c-ground); color: var(--c-text); font: 400 17px/1.5
 @media (max-width: 560px) {
   :root { --pad: 24px; }
   .dep .stats > div { padding: 22px 16px 22px 0; } .dep .stats > div:nth-child(2n) { padding-left: 16px; } .dep .stats b { font-size: 2.2rem; white-space: normal; } .dep .stats b small { display: block; margin: 4px 0 0; letter-spacing: .14em; }
+  .dep .uses { grid-template-columns: 1fr; }
   .dep .gates { grid-template-columns: 1fr; } .dep .gates li { border-right: 0; border-bottom: 1px solid var(--c-hair); } .dep .gates li:last-child { border-bottom: 0; }
   .dep .ticket .m, .dep .contact { padding: 28px 22px; } .dep .wl2 .two { grid-template-columns: 1fr; }
   .dep .flap i { width: 56px; font-size: 2.6rem; }

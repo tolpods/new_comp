@@ -55,7 +55,7 @@ function loginView(stage = 1, ctx = {}) {
       sessionStorage.getItem('tp_expired') ? expiredBanner(CONFIG.sessionMin) : null,
       invite.c ? h('div', { class: 'banner good' }, '✓ Your code was filled in from your invitation. Tap Continue.') : null,
       h('div', { class: 'field' }, h('label', {}, 'Tolpods invitation code'), code, h('span', { class: 'hint' }, `The ${LEN}-character code sent to you by Tolpods. Letters and numbers.`)), err, btn,
-      h('p', { style: 'margin-top:18px;font-size:14px' }, h('button', { type: 'button', class: 'link', onclick: () => supportModal({ kind: 'signin', email: '' }) }, 'Trouble with your code?')), h('p', { style: 'font-size:13.5px;color:var(--faint)' }, 'Tolpods team member? ', h('a', { href: 'admin.html' }, 'Admin sign in'), ' · ', h('a', { href: '../index.html' }, '← Back to tolpods.com')));
+      h('p', { style: 'margin-top:18px;font-size:14px' }, h('button', { type: 'button', class: 'link', onclick: () => supportModal({ kind: 'signin', email: '' }) }, 'Trouble with your code?')), h('p', { style: 'font-size:13.5px;color:var(--faint)' }, h('a', { href: '../index.html' }, '← Back to tolpods.com')));
     let devBox = null;   // Prototype helper (mock mode only)
     if (CONFIG.mode === 'mock') {
       const inv = S.load().invites.filter(i => i.status !== 'revoked');

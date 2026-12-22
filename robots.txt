@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /investors/
 Sitemap: https://tolpods.com/sitemap.xml
